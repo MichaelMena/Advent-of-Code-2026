@@ -1,0 +1,10 @@
+name = "AoC-Lean"
+version = "0.1.0"
+defaultTargets = ["aoc-lean"]
+
+[[lean_lib]]
+name = "AoCLean"
+
+[[lean_exe]]
+name = "aoc-lean"
+root = "Main"

@@ -30,3 +30,6 @@ def main : IO Unit := do
   IO.println output
 
 #eval 590 * 535 * 655 -- Pure laziness
+
+--- Part 2
+#eval 409 * 424 * 145 --- Again super lazy, but I guess this is one advantage of using a sort?

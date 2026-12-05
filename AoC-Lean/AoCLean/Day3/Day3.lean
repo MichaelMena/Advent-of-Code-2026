@@ -1,5 +1,5 @@
 -- Day 3
-
+--Part1
 def parseMatrix (m: String): Array (Array Nat) :=
  let rows := (m.splitOn "\n").filter (. ≠ "")
  rows.toArray.map fun rows => rows.toList.toArray.map fun m => if m == '#' then 1 else 0
@@ -22,3 +22,4 @@ def main : IO Unit := do
   let matrix := parseMatrix input
   let output := countSquare matrix
   IO.println output
+--Part
